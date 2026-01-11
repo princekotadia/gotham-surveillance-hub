@@ -1,0 +1,419 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Asimovian&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Tourney:ital,wght@0,100..900;1,100..900&display=swap');
+
+.jetbrains-mono-display {
+  font-family: "JetBrains Mono", monospace;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.asimovian-regular {
+  font-family: "Asimovian", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.tourney-batman {
+  font-family: "Tourney", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+
+* {
+    margin: 0%;
+    color: aqua;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+body {
+    background-color: #000;
+    margin: 7px 5px;
+    /* border-radius: 7px; */
+}
+
+.border{
+    border: 1px solid aqua;
+}
+
+.info {
+    font-size: 17px;
+    display: flex;
+    flex-direction: row;
+    column-gap: 80px;
+    color: aqua;
+}
+
+.header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 0px 20px;
+    border: 1px solid aqua;
+    align-items: baseline;
+
+}
+
+.camFeed{
+    max-width: 70vw;
+    /* max-height: 100vh; */
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 10px;
+    row-gap: 5px;
+    border: 1px, solid aqua;
+}
+
+.box {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    padding: 5px;
+        /* border: 1px, solid aqua; */
+
+}
+
+.box video{
+    width: 90%;
+    height: 90%;
+    object-fit: contain;
+    border: 1px, solid aqua;
+    border-radius: 10px;
+    margin-top: 5px;
+    align-self: center;
+    filter: grayscale(100%);
+}
+
+.box video:hover{
+    filter: grayscale(0%)
+    
+}
+
+.active {
+    /* border: 3px, solid aqua; */
+    border-radius: 20px;
+    box-shadow: 0px 0px 15px 0px aqua ;
+}
+
+.active video, .active video:hover{
+    filter: blur(5px) grayscale(100%);
+}
+
+.box p{
+    font-family: "JetBrains Mono";
+    font-size: 13px;
+    align-self: center;
+}
+
+main {
+    display: flex;
+}
+
+.details {
+    width: 30vw;
+    margin: 20px;
+    border: 1px solid aqua;
+    border-radius: 10px;
+}
+
+.detailImg {
+    width: 90%;
+    margin: 0px auto;
+    border: 2px solid aqua;
+    border-radius: 10px;
+    box-shadow: 0px 0px 15px 0px aqua;
+}
+
+.things {
+    display: flex;
+    flex-direction: column;
+    row-gap: 15px;
+}
+
+.detailText{
+    margin: 10px 15px; 
+    font-size: 20px;
+}
+
+#flag {
+    height: 40px;
+    width: 230px;
+    margin: 10px auto;
+    background-color: aqua;
+    color: #000;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 20px;
+    box-shadow: 0px 0px 10px 0px aqua;
+}
+
+.flagged {
+    color: red;
+    border: 2px solid red;
+}
+
+p {
+    white-space: pre-line;
+}
+
+.logs {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+
+    display: flex;
+    flex-direction: column;
+    row-gap: 40px;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.logsList {
+    width: 60vw;
+    height: 70vh;
+    background-color: rgba(0, 0, 0, 0.7);
+    border: 1px solid aqua;
+    box-shadow: 0 0px 10px 2px aqua;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 5px;
+    overflow: scroll;
+    scrollbar-width: none;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.logPlay{
+    width: 60vw;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+#srchLogs {
+    width: 40vw;
+    background-color: rgba(0, 0, 0, 0.8);
+    border: 1px solid aqua;
+    box-shadow: 0px 0px 10px 0px aqua;
+    border-radius: 20px;
+    text-align: center;
+}
+
+#close {
+    /* position: absolute; */
+    /* top: 40px;
+    right: 200px; */
+    background-color: aqua;
+    height: 40px;
+    width: 40px;
+    font-size: 30px;
+    border: none;
+    color: #000;
+}
+
+.terminal {
+    background-color: aqua;
+    color: #000;
+    /* border-radius: 20px; */
+    font-size: 15px;
+    width: 140px;
+    font-weight: 600;
+    clip-path: polygon(10% 0%, 100% 0%,90% 100%, 0% 100%);
+
+}
+
+footer {
+    text-align: center;
+    margin-top: 8px;
+    animation: pulse 1s infinite alternate;
+}
+
+@keyframes pulse {
+  from {
+    text-shadow: 0 0 5px aqua, 0 0 10px aqua;
+  }
+  to {
+    text-shadow: 0 0 10px aqua, 0 0 10px aqua, 0 0 40px aqua;
+  }
+}
+
+.login ,.over{
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.9);
+
+    display: flex;
+    flex-direction: column;
+    row-gap: 180px;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.loginPop {
+    width: 35%;
+    height: 40%;
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+    background-color: rgba(0, 0, 0, 0.9);
+    border: 2px solid aqua;
+    border-radius: 20px;
+    box-shadow: 0px 0px 15px 0px aqua;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+#welcome{
+    font-family: 'Tourney';
+    font-size: 35px;
+    /* font-variant: small-caps; */
+    letter-spacing: 3px;
+    animation: pulse 1s infinite alternate;
+}
+
+#username{
+    width: 230px;
+    height: 30px;
+    background-color: transparent;
+    border: 2px solid aqua;
+    /* border-radius: 5px; */
+    /* padding: 10px; */
+    text-align: center;
+    /* box-shadow: 0px 0px 7px 0px aquamarine; */
+    clip-path: polygon(10% 0%, 100% 0%,90% 100%, 0% 100%);
+}
+#username:focus{
+    outline: none;
+}
+
+.enter {
+    width: 150px;
+    height: 30px;
+    color: #000;
+    background-color: aqua;
+    clip-path: polygon(0% 0%, 85% 0%,100% 100%, 15% 100%);
+    box-shadow: 0px 0px 15px 0px aqua;
+}
+
+.critical {
+    border-radius: 20px;
+    box-shadow: 0px 0px 15px red;
+}
+
+.critical p{
+    color: red;
+}
+
+.critical video{
+    border: 1px solid red;
+    /* border-color: red; */
+    /* filter: hue-rotate(90deg); */
+}
+
+.rec{
+    position: absolute;
+    top: 40px;
+    right: 35px;
+    width: 10px;
+    height: 10px;
+    background-color: red;
+    border-radius: 5px;
+    animation: bgPulse 1s infinite alternate;
+    z-index: 100;
+}
+
+@keyframes bgPulse {
+  from {
+    box-shadow: 0 0 5px red, 0 0 10px red;
+  }
+  to {
+    box-shadow: 0 0 10px red, 0 0 10px red, 0 0 40px red;
+  }
+}
+
+.gameOver {
+    width: 35%;
+    height: 30%;
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+    background-color: rgba(0, 0, 0, 0.9);
+    border: 2px solid maroon;
+    border-radius: 20px;
+    box-shadow: 0px 0px 15px 5px maroon;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+#overHead {
+    color: red;
+    font-family: 'Tourney';
+    font-size: 30px;
+    animation: flicker 2s infinite
+}
+
+#overText {
+    color: red;
+    text-align: center;
+    padding: 0px 80px;
+    font-size: 20px;
+}
+
+@keyframes flicker {
+  0%, 18%, 22%, 25%, 53%, 57%, 100% {
+    text-shadow: 
+      0 0 4px maroon,
+      0 0 11px rgb(255, 255, 255),
+      0 0 19px maroon;
+  }
+  20%, 24%, 55% {        
+    text-shadow: none; /* The "flicker" off moment */
+  }
+  80% {
+    text-shadow: 
+      2px 0 1px green, 
+      -2px 0 1px lightblue; /* Chromatic aberration glitch */
+  }
+}
+
+
+.loadingText {
+    text-align: center;
+}
+
+.accessing {
+    font-size: 40px;
+    font-family: 'JetBrains Mono';
+    text-align: center;
+    font-weight: 500;
+    animation: flicker 1s infinite alternate;
+    /* font-variant: small-caps; */
+    letter-spacing: 3px;
+    /* line-height: 80px; */
+}
+
+.acsInst{
+    font-size: 20px;
+    font-family: 'JetBrains Mono';
+    text-align: center;
+    /* margin: 40px auto; */
+    animation: pulse 1s infinite alternate;
+    position: fixed;
+    bottom: 80px;
+
+}

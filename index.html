@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gotham Surveillance Hub</title>
+    <link href="style.css" rel="stylesheet"/>
+    <link rel="icon" type="image/x-icon" href="batman-logo.png" >
+</head>
+<body>
+    <div class="border">
+
+        <div class='login'>
+            <div class="loginPop">
+                <p id="welcome">Welcome Bat!</p>
+                <input id="username" type="text" placeholder="Username..."/>
+                <button class="enter"><strong style="color: black; font-size: 15px;"> Access GSH</strong></button>
+            </div>
+        </div>
+
+        <header class="header">
+        <div class="info">
+            <p id="tick"></p>
+            <p id="user"></p>
+        </div>
+        <!-- <p>avoid critical state and guard Gotham city</p> -->
+            <button class="terminal">SYSTEM LOGS</button>
+    </header>
+
+    <main>
+        <div class="camFeed">
+            
+        </div>
+        <div class="details">
+            <p style="background-color:aqua; border-radius: 10px 10px 0px 0px; color: black; text-align: center; font-size: 20px; font-weight: bolder;">Details Panel</p>
+            <div class="things">
+                <p style="margin: 30px auto 0px; font-size: 20px;">FEED ANALYSIS</p>
+                <video loop muted id="image"></video>
+                <p id="location" class="detailText">LOCATION: </p>
+                <p id="status" class="detailText" >STATUS: </p>
+                <p id="action" class="detailText" >ACTIVITY: </p>
+                <button id="flag">FLAG FOR REVIEW</button>
+            </div>
+            
+        </div>
+    </main>
+    </div>
+    
+
+    <div class="logs">
+        <div class="logPlay">
+            <input type="text" id="srchLogs" placeholder="Filter logs...">
+            <button id="close">X</button>
+        </div>
+        <div class="logsList" id="logsList"></div>
+        <div class="logsList" id="srchedLogs"></div>
+    </div>
+
+    <div class="over">
+        <div class="gameOver">
+            <p id="overHead">GSH : SYSTEM OVERLOAD</p>
+            <p id="overText">BatTerminal seems to be in wrong Hands :(</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>GOTHAM CITY OS - VERSION 1.2 - SECURE TERMINAL</p>
+    </footer>
+
+    <audio id="bgMusic1" src="audios/background2.mp3" loop></audio>
+    <audio id="bgMusic2" src="audios/citybot-ambient.mp3" loop ></audio>
+    <audio id="flagSound" src="audios/flag.mp3" preload="auto" ></audio>
+    <audio id="click" src="audios/click.wav" preload="auto"></audio>
+    <audio id="log" src="audios/alert.mp3" preload="auto"></audio>
+    <audio id="loginSound" src="audios/login sound.wav" preload="auto"></audio>
+    <audio id="loginSoundBoom" src="audios/login sound boom.mp3" preload="auto"></audio>
+    <audio id="srch" src="audios/search.wav" preload="auto"></audio>
+    <audio id="crtclAlrt" src="audios/critical alert.mp3" preload="auto" loop></audio>
+
+
+    
+    <!-- <audio id="bgMusic" src="audios/scanning.wav" loop autoplay></audio> -->
+
+</body>
+
+<script src="script.js"></script>
+</html>
